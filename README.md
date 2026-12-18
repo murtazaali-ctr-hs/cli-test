@@ -8,7 +8,7 @@ To start, click **Use this template** › **Create a new repository**, and follo
 
 ## What's in here
 
-A one-page dashboard that reads `data.json` and draws a bar chart, plus a social card image that redraws on every deploy. It starts with a week of sample weather for one city. It's plain HTML, CSS and JavaScript, published with GitHub Pages through GitHub Actions.
+A one-page dashboard that reads `data.json` and draws a bar chart, plus a social card image that redraws on every deploy. It begins with a week of sample weather for one city. It's plain HTML, CSS and JavaScript, published with GitHub Pages through GitHub Actions.
 
 ## Set up Pages first
 
